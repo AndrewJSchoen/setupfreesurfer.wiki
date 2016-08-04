@@ -39,15 +39,15 @@ Setupfreesurfer will create a number of scripts, which call upon standardized sc
 #### Initialize base, timepoints 1 & 2: ####
 `/path/to/directory/scripts/Base_Initialize.sh --subject 001 --timepoint 1 --timepoint 2`
 #### Rerun base, timepoints 1 & 2, talairach edits: ####
-`/path/to/directory/scripts/Cross_talRerun.sh --subject 001 --timepoint 1 --timepoint 2`
+`/path/to/directory/scripts/Base_talRerun.sh --subject 001 --timepoint 1 --timepoint 2`
 #### Rerun subject, timepoints 1 & 2, mask edits: ####
-`/path/to/directory/scripts/Cross_maskRerun.sh --subject 001 --timepoint 1 --timepoint 2`
+`/path/to/directory/scripts/Base_maskRerun.sh --subject 001 --timepoint 1 --timepoint 2`
 #### Rerun subject, timepoints 1 & 2, cp edits: ####
-`/path/to/directory/scripts/Cross_cpRerun.sh --subject 001 --timepoint 1 --timepoint 2`
+`/path/to/directory/scripts/Base_cpRerun.sh --subject 001 --timepoint 1 --timepoint 2`
 #### Rerun subject, timepoints 1 & 2, wm edits: ####
-`/path/to/directory/scripts/Cross_wmRerun.sh --subject 001 --timepoint 1 --timepoint 2`
+`/path/to/directory/scripts/Base_wmRerun.sh --subject 001 --timepoint 1 --timepoint 2`
 #### Rerun subject, timepoints 1 & 2, gm edits: ####
-`/path/to/directory/scripts/Cross_gmRerun.sh --subject 001 --timepoint 1 --timepoint 2`
+`/path/to/directory/scripts/Base_gmRerun.sh --subject 001 --timepoint 1 --timepoint 2`
 
 ### Long ###
 #### Initialize subject, time 1: ####
