@@ -1,4 +1,3 @@
-# Setup
 Running the script with the `-h` option will output a help page, which lists the information below.
 ## Usage:
 `setupfreesurfer [options] (--data_dir <dir> | -d <dir>) (--code_dir <dir> | -c <dir>) [(--freesurfer_home <dir> | -f <dir>)] [(--name <str> | -n <str>)] [--host <host>]`
