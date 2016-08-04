@@ -1,0 +1,2 @@
+Workflow:
+[Running Setup](https://github.com/AndrewJSchoen/setupfreesurfer/wiki/Setting-Up-a-FreeSurfer-Project) > [Initializing/Rerunning](https://github.com/AndrewJSchoen/setupfreesurfer/wiki/Initiating-and-Rerunning-Subjects) > [Viewing](https://github.com/AndrewJSchoen/setupfreesurfer/wiki/Viewing-Subjects) > [Extract](https://github.com/AndrewJSchoen/setupfreesurfer/wiki/Extracting-Data)
